@@ -9,7 +9,6 @@ I am a Computer Science undergraduate and research assistant at the University o
 | Repository | What it is |
 | --- | --- |
 | [gramr](https://github.com/gcs0/gramr) | R package for cross-genre authorship attribution. It removes genre effects from the features before training. |
-| [GAMA](https://github.com/gcs0/GAMA) | The R scripts for genre-residualized attribution, from corpus preparation to evaluation. |
 | [ModellingAA](https://github.com/gcs0/ModellingAA) | Authorship attribution in R with lexical, punctuation and part-of-speech features and an elastic-net model. |
 
 ## Papers
