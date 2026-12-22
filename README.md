@@ -1,33 +1,24 @@
-## Hi there 👋
+# G. Çağatay Sat
 
-<!--
-**gcs0/gcs0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science undergraduate and research assistant at the University of Aizu, Japan. I work on **forensic authorship attribution**, i.e. identifying who wrote a text from the writing style alone, and on making sure the model picks up the author and not the topic or the genre.
 
-Here are some ideas to get you started:
+[Website](https://gcs0.github.io) · [Google Scholar](https://scholar.google.com/citations?user=sZZq_QIAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/cagataysat) · [Email](mailto:s1312006@u-aizu.ac.jp)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-## Skills
+## Code
 
-Programming languages:
+| Repository | What it is |
+| --- | --- |
+| [gramr](https://github.com/gcs0/gramr) | R package for cross-genre authorship attribution. It removes genre effects from the features before training. |
+| [GAMA](https://github.com/gcs0/GAMA) | The R scripts for genre-residualized attribution, from corpus preparation to evaluation. |
+| [ModellingAA](https://github.com/gcs0/ModellingAA) | Authorship attribution in R with lexical, punctuation and part-of-speech features and an elastic-net model. |
 
-![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white&style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white&style=for-the-badge)
+## Papers
 
-Software:
+- **WikiFirst: A Genre-Fixed, Content-Controlled Corpus for Evaluating Content Effects in Authorship Analysis.** D. Nguyen, G. Ç. Sat, E. Pyshkin, J. Blake. LaTeCH-CLfL @ EACL 2026. [Paper](https://doi.org/10.18653/v1/2026.latechclfl-1.31) · [Dataset](https://doi.org/10.34740/kaggle/dsv/14797130)
+- **Modelling the Relative Contributions of Stylistic Features in Forensic Authorship Attribution.** G. Ç. Sat, J. Blake, E. Pyshkin. RANLP 2025. [Paper](https://doi.org/10.26615/978-954-452-098-4-123)
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=Linux&logoColor=black&style=for-the-badge)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge)
+## Tools
 
-Learning:
+**Python** (PyTorch, Hugging Face Transformers, scikit-learn, pandas) · **R** (quanteda, glmnet) · **C** · **Bash** · **Linux**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
+Currently learning JavaScript.
